@@ -385,7 +385,7 @@ class SpotBodyWrapper():
         # Prevent the robot from moving faster than the configured speed limit
         speed_ratio = 1.0
         if abs(v_x) > abs(self._max_cmd_x): speed_ratio = min(speed_ratio, abs(self._max_cmd_x/v_x))
-        if abs(v_y) > abs(self._max_cmd_y): speed_ratio = min(speed_ratio, abs(self._max_cmd_x/v_y))
+        if abs(v_y) > abs(self._max_cmd_y): speed_ratio = min(speed_ratio, abs(self._max_cmd_y/v_y))
         if abs(v_rot) > abs(self._max_cmd_rot): speed_ratio = min(speed_ratio, abs(self._max_cmd_rot/v_rot))
 
         v_x *= speed_ratio 
